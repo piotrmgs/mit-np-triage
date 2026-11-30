@@ -1,0 +1,764 @@
+{
+  "data_dir": "../data/mitdb",
+  "features_sha256": "0a7f459cb9b6abbef0fa991730279c9fb22ade251d5bfc712b0510149f03e0f3",
+  "file_sha256": {
+    "100.atr": "8d8a5349fb16638ebbf649f1779d12e96d91b736b2aafe59db43719ae583d471",
+    "100.dat": "b2ea3c250e56e48f4b7b90697832b8ecd1afa1e0bb31f2dcfea4ed6e1075a639",
+    "100.hea": "60ebc904c7bf3e04d142638d3fd5c903e8dc9f10f1ea3264e07926aa089ee75e",
+    "101.atr": "441cdd6486cfdf4c53e344d1048ab81296773e7058d53069022adc68543a0663",
+    "101.dat": "698d1ea6f472d23ca50317c72c96cda2698badd8578220ed0380cdf241e39006",
+    "101.hea": "d5f02fbe8673fa05465442191b98ca0d28a1670e7ef0e83fb9ef8723113a311c",
+    "103.atr": "392ce37fbc7e89b3f14998e197a844f23cce6a3db6edaa71b4b49bf3ca5b6596",
+    "103.dat": "f7994f0bd196730779998b4bddf26cb47f396599fb370a08b5cb29a3ac4d555d",
+    "103.hea": "3da9706fc27cc5d627a31b04b74b908ac0b6e061843a87cbd57801e5ea0fed7b",
+    "105.atr": "278d534c1ad952a6d41db963b6b2b00be070d8dd5fa66545caa5c18edcc36497",
+    "105.dat": "fcd0153dfea69c749194bb73de7db124588857cfa2f6aecb72754894c8afde02",
+    "105.hea": "9a024eebf8e9baf630308815e689d7e3eab471ab0069db6aded127c396418d48",
+    "106.atr": "585347e6d1bd3ad89cdb52cb80945878a5e51026d81f871a376bb6e13936f7fa",
+    "106.dat": "c017bc18b95b1f970bca143a044ee5d54168648b541e47aa656f2737a59c1202",
+    "106.hea": "ad5ed3ee5603926a07a09f0d0c9e2a7ff10a705dbafcde3d185317730a8839ab",
+    "108.atr": "ea227008ac3bc4ada87807117909e77ae0643d5a8bc09f32b9096a35f140cbf3",
+    "108.dat": "229a4ef62679dc5c6ea781bfbaec2bd784151fc9f9517f4cdecd533a9431eb20",
+    "108.hea": "1c461d963db1883589a975daa80b4104eee6cabb2f5cfec3e0d63b78e7a6a405",
+    "109.atr": "2eef456587bab17263a126063321c040affa29bc4ccfdf2a2bc7fe50709fa1b8",
+    "109.dat": "267afd6ced7a1fd5a8bcd21fcc2b83287e37e3ef57f32e8a0fe39a6e021951cd",
+    "109.hea": "3b21402a9a096acb6a2199b25681e40b0dd201494cb023ded514cd9726bb7fad",
+    "111.atr": "372ed78bb0bbe7d5d9dc7e676c03d72530729775b5cfa94501485329fc47b8cb",
+    "111.dat": "8372d98ae59fbfd023502a9d0fc03fb5383083da92584b964484e18593e08485",
+    "111.hea": "9e635a715d6cc44a716a7a73c6dd365bd94099f94e63accb2a65c5b25b4b69b5",
+    "112.atr": "69cf7ee24d65a5430162ae9b6452be9d4855c2af47f91976b7f02038ea115002",
+    "112.dat": "3c7af9758687314255b5d946a58d9509d53ecf2a300230684fa8ecf00b774bdb",
+    "112.hea": "a78dc4b0907b3db806395cff76b3a2e9a70e889b9dc3702c7de55aa8b41abd7d",
+    "113.atr": "39527d597a246410d2c16f062600c73271a73a7503d49cafd1d17508af4cd432",
+    "113.dat": "f5509b71dabaaa11c53f687ee17aab0071bce3d471e2ab77c71a6434f5b7aacf",
+    "113.hea": "848ed5243adaf3b53c72b36b1a5a8b5b8cf585a1d78a02e7b25c1d38818d4343",
+    "114.atr": "5280acb082b654d64944137987a00fbc2105b3a3fcdda75d0bf11d4644e40d9f",
+    "114.dat": "2ae83463edcfec256b79ce93716dcb40f289bacbe9e5e7a66cd00d0a31099d4b",
+    "114.hea": "830ba89cebf60945db0c78332e3cc6c64acbe218f6f16594660d4f17423ee889",
+    "115.atr": "4980667b19b7a637729d40762f071b483d69f5431db818cbddc9a8ae64cc4da2",
+    "115.dat": "34185efe9889608c76ebfbf5a467d3457970c6d11b77a2bf81b94bcf46e07c41",
+    "115.hea": "3212847a692bf3bc5e1dde0343d272e7d56735983276031420060d51d0cdd41c",
+    "116.atr": "abd31e2c878073e67319d5a6fa34923fe117cca02e5c80318378405c853ccbef",
+    "116.dat": "0ab38cfca76d816673213dcd570504bb3ab02ef76d51540fd7a6075bc580ad85",
+    "116.hea": "5553273cafa68c106468ddfaa3bd1d6a30daec53cff1642d3592a20110b2edad",
+    "117.atr": "232beaacf4a4eb4b6d2f2242f01ecae3d2842be1dd0afe890037ae050f91ce63",
+    "117.dat": "2ce7de6f20baf4cfef0369f9a13fa53784d18e2da78c11afa1e4c55e8ad1900e",
+    "117.hea": "452e70b5eb3fe3ebc3fc61284f70b788dbf83bb98f951c2b0bb5f0b95156d06a",
+    "118.atr": "77afd5400648d128223d5029a49c442f5abd65ba997f732489cb8eed39d71551",
+    "118.dat": "66ea4b70b7d64abd0f49089ae1b8f0f577664c46e5b29ac23b291934e063df15",
+    "118.hea": "48a3d0c4e7742ca0e39a2cbb3ea5142a4d41261adbd0bb25651e0fcd9c6aef2b",
+    "119.atr": "fd919c8ea20eed4a22fb37984977f30ce48d382eefd2d90934bf947a88e0fd7b",
+    "119.dat": "02a286a28e69b441568add915f16a2856b22bab893bf8729ee9654411ed3a5aa",
+    "119.hea": "658f01382d7280a06e2f4c06363569d477394a6898c69ee788bb383f6092df63",
+    "121.atr": "dbda472aa08eeb6bbbf775b8123e466a7ee57638caecd156407de3141c9fa71c",
+    "121.dat": "679f374a7b2557fed04a4bc5648301ce9bdd38e5a4f13b2e63ebbcf7cb3fb482",
+    "121.hea": "1838d38ff54fed9b831207761d7321682dad0b693f944e4c3a4e6388c46ca6ff",
+    "122.atr": "34966d92a94c72126253c0297407cff78e53be1f72c6814e28676bcda8be90de",
+    "122.dat": "a700c794bfe23565603d75dc5706915f5436e522802d260e758683d11f5b9e13",
+    "122.hea": "b43ca64ed2c6e69d15def2c30f8cb2cbf25cb807f9530b1e7d5cfed2fd496f70",
+    "123.atr": "061bfd2590fd9d6040d32741a19697491dedb65cbbc5b3865a5c50d49f52d709",
+    "123.dat": "8a685a846b82d72aac4dd86171ad0fe5b19c0bd9ce51ddc1e6f015f73b2d8c3a",
+    "123.hea": "aab5351e9da6f4beb22392f1a469df4a9e4b8017fea820432cf7d1846244d094",
+    "124.atr": "f9c8cac368f1f6ba8895ae47f5771c82597374c1e6b030385ca2eb186454677c",
+    "124.dat": "296988e49d2653eb499ad0b17c46826b4296b7eaf94df3f76f1ba2dcdf6bc48b",
+    "124.hea": "2200f917fe7a1fa817b79069a274d3291a6fa66289521af5e7d38edeb3e82bce",
+    "200.atr": "f9624a11696760427d75314a78c31f89ca3c446af855890c8f8b66cddd8b3a3f",
+    "200.dat": "a9e203b3807b9fcd3647cde03444437cb8eec7f5128a8eb413edafb394272e0f",
+    "200.hea": "9e0c2ff5b790cf624deab0ccb8a9f211a9e29a748d8197da3c1ee7c5b596b40c",
+    "201.atr": "df1276b6c6952b177ec6eea2be3edc7a96888454107a3ee56be880b0afaf6f35",
+    "201.dat": "16610ae46eff900794597503d15af4572a8b1518f18dbed2843b7e68c81f3898",
+    "201.hea": "dba34d6252879af28c1d10cde200989a4f6507d98df4395f5cba5f81af5b7e5a",
+    "202.atr": "16d59e44564844c39a648164580a69e71f1657e951e6ad121b64eb1a11db037d",
+    "202.dat": "0c990e4142de6be898de4b21bd6e6705cd567e5d97cb731a994dc5aee9c7142d",
+    "202.hea": "6822216d1bc51f7014637c53e543cdc3863fea4ee3fec3aa99fb0762aece0cba",
+    "203.atr": "2573f948e54a538983a44bf946e3e61cdda60e898b4c65ca8559b57c4877c706",
+    "203.dat": "5ba7d2237fc838438efd8bb0a3baeffc5de2e70c76e3ab7e401e811ad82f43e0",
+    "203.hea": "25b3a3107dd00221b245ef5c23ffdfbd07caaf58e2cf377734f3a947361b26a5",
+    "205.atr": "0ae55e31175b9ba36e09c3b556b15e3e70f254936a2634d5ff341dfb86a74ea9",
+    "205.dat": "8a513c39e6d9a1d732de0b3909a87aa1fcfd4bd55ab5f59a5b810967d252af36",
+    "205.hea": "739f76bbcbbfdad1f260a043a5f7106f6e912894065b15ea75bee42af0380a2a",
+    "207.atr": "cceb64d68033a277d2d5669458d49258295102dd3e20614a0ca7d63b67009404",
+    "207.dat": "139f99250366fbf347cba4d8ea1fbe788f98cb1b93b70f50ccba70122d908605",
+    "207.hea": "7645d488d4c304760aae0a709193ffa13692c317b551bcbdcbb37011032178d8",
+    "208.atr": "33878519ee34d00cb233fdb15b11c2b8da0b0aea2e643d31b07105cc3392edf4",
+    "208.dat": "22873623623c44ee413a5b60cacb15d4af2723734836fb3ae45d9ff96bdb36e7",
+    "208.hea": "5a27efda1bea972440a0b5f40a1c322898693e9602d5ce4722fe750b7dea46e9",
+    "209.atr": "c0697b176e7caf49e34f93e28eaeeff7167e2de380a8698f6cb3fb3a5fcb1c84",
+    "209.dat": "e2516dd126ea85529d9a0e8442fef5d880a492d41f0692a76e648c8437f15c5f",
+    "209.hea": "9ac1abedc17f898bf6a1db9c64c38ccf4f065ebc3989ee7740f4c0796655e590",
+    "210.atr": "5a46bef3d185c903b1ce099a988898fc829cea7e6c5bc1984532efd694fa8db6",
+    "210.dat": "76e971fba03c0ae2ab261c7446240987ecde82f45dad1d4f36e290b950eb464b",
+    "210.hea": "9d6a422834435fb8d267256f4fd01bfd8158b511f662c4b5dd8c60059944a322",
+    "212.atr": "dc4d0bec7e3ced82f67ef9d5264bcdb3d167c2214125eb04891040fbbb340816",
+    "212.dat": "6b63d3e20c40073be852e8121196d5de2ede502168fcb6c10ca5af841418cc5c",
+    "212.hea": "f67d7c99a8ba055941e8aa98fd1f31dfd7dd1d957c85f40b488237eecba61aad",
+    "213.atr": "44349e22176aad3f688ca9a62f283a993927a0b9ef6d97f473cde3b16cfabc9a",
+    "213.dat": "0cb13cd9299b0ab68f8f3064b2ab72f853d155abb277b68daef0a26cbc173b0d",
+    "213.hea": "6b64b05c7a28630acf3ffb5e541d635e3fc854ea3602b1b355762f94c6058f17",
+    "214.atr": "09c588b0623f6dc6138928ce2006f294c4ef3da143eec2cdba6eddb9b1597214",
+    "214.dat": "a886b1ceb56e950858dedf5b56d3fdb5f26aef3667f8effcb880c1c000ee0cd3",
+    "214.hea": "beb6b379e93cbe94eb9f1461cccaa0131940e14322df4abbc07665b722ed9206",
+    "215.atr": "94968307b89eb0be766cbb88617f08571ed41b3b25b294d19a72b7ffd2525aee",
+    "215.dat": "9e28799b5733a2d60470653e6f6ca26610143303233a1b7559cff54e2ad26ef9",
+    "215.hea": "a326c25698a0773a6be986f2cae499981224d3c61d8fdcddfbb3beaf3ff0bcbd",
+    "219.atr": "271928544ce78772669c50b26cf4de163a53f5b90187b5d8080928def79f0e6a",
+    "219.dat": "7fc27b77e313aaa40da9f39783f8fb29a6a910be148e67463e5093793644751a",
+    "219.hea": "d14f0ffbf19f9842dbaa15f82bcedbc7b9b96f00f422b7e4da31112a1d1b2b67",
+    "220.atr": "9cf9f330823e2a9850d51a7fce1f8ecfe5bb84e80e89412bd9f4de6a67f9ccc7",
+    "220.dat": "c01ca1a76fb3a89e96134a08f2e5aa6e760eda59ea9086ba8aaa13ba0cca9cff",
+    "220.hea": "af40adc6deb9c0e942432e69a7153e41ac252eb6c15a24a715ef258469cda2e5",
+    "221.atr": "92549b966cc17bcf2edf00a97237d1e350a761d9ffe20065b5ed303848aad7ae",
+    "221.dat": "274d17c6a35f7adcbb10a59ea34350e5ad299c2d69e4fa579d8863213e1fe9ae",
+    "221.hea": "09afd18974ee6e0cfa8b5b6ce80112c4df0cfbb8c8d01d3d085ecdf7790ada7b",
+    "222.atr": "a0206b778a9f073d451023e802e52059754648e83fe1dc669395b4884ccad356",
+    "222.dat": "0510bf39ed2925a83debd249492bdfe77c575148376aaabeba4c7b7a2451ac5d",
+    "222.hea": "a395bf5e58492e6724616532aae1cca7c50626fd66fe61f843a92adadc27293d",
+    "223.atr": "beaa5cb3eb5fb64a5f9e1dfcac9297f9564b379c9c354cbf8f9f927d9b81ccf1",
+    "223.dat": "1d42aa9e13f7349287ae5f0f00b40078c01aadd39e2cad1001ab42d3b7484594",
+    "223.hea": "bbd414e57b6eafa53204fb7eeb1212c9d47f598f36e8838b103bfb68a316ca85",
+    "228.atr": "7e08ee90f668800fb3e1a66193fb8f8b4b91c3ec2f52f384756bab826e019d1d",
+    "228.dat": "b2421f15447772bb7a38f5073e4e07d5d9be50d875441a4a0821c9e22b78fdac",
+    "228.hea": "b4a2796ca39816b32d5b24c2c1d0a2aa355d159aafd7ecbfb1cdf11a695a14d8",
+    "230.atr": "403d0d4842ba7135b1e14b9e5c50cba214753a0e17bf979090b2c6a8018f7eae",
+    "230.dat": "fba09ea54d9caa342c54c46e0df247335345b02444f7d15162906adfef55d057",
+    "230.hea": "5738bb479316dcc324b27807bbbffd8878da6156707c6cfbc08dcd0fa4771671",
+    "231.atr": "b82cc005618eab81b3a246ca5c5a61903f3c0f40c191d7fb953adf054ea691de",
+    "231.dat": "7d4f56d6c4b1d50322154381c1d8761457c2f2696973e915a3c19d8a5b789595",
+    "231.hea": "733195a792e806a897531475eabcdec71e96f7b6cd7bcf57f9f1b2538cb13503",
+    "233.atr": "c9ce42ecefa9a92e2ec69f9d237d8a53c67c60b31a25d579356ea8910bcc368a",
+    "233.dat": "6ccd6b1fa0cafc052369e7ec0a99cc6c3b56b3c12afff26db800c55a826211b4",
+    "233.hea": "d5ef73b3b4a98bec6e3d853db08ff18b0a1a9173c95327bcb15b2cfecee99b85",
+    "234.atr": "e829a3e4131fbe9420c1740bfb5000b3f4f64a2b40aa5f739ed6420f75be6785",
+    "234.dat": "89f826307bfc91a554021da87c17b88b843ed3d26aa9ea237fc6f7c8af00da6d",
+    "234.hea": "91c94c803d05f637cc29a3f353d88e1c25b20a25957c8cc25f7cbbf9fe2627c9"
+  },
+  "im_mu_raw": {
+    "abs_max": 1.249000902703301e-16,
+    "frac_exact_zero": 0.14025738002848864,
+    "n_distinct": 958,
+    "std": 7.743316408855373e-18
+  },
+  "n_N": 74534,
+  "n_V": 6902,
+  "n_beats": 81436,
+  "n_records": 43,
+  "per_record": [
+    {
+      "im_mu_abs_max": 1.3877787807814457e-17,
+      "im_mu_std": 2.5948843226800597e-18,
+      "n_N": 2238,
+      "n_V": 1,
+      "n_beats": 2239,
+      "patient_group": "100",
+      "record": "100",
+      "sig_names": [
+        "MLII",
+        "V5"
+      ]
+    },
+    {
+      "im_mu_abs_max": 1.4148838350935833e-17,
+      "im_mu_std": 3.766811309432737e-18,
+      "n_N": 1860,
+      "n_V": 0,
+      "n_beats": 1860,
+      "patient_group": "101",
+      "record": "101",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 5.898059818321144e-17,
+      "im_mu_std": 5.2154482887948026e-18,
+      "n_N": 2082,
+      "n_V": 0,
+      "n_beats": 2082,
+      "patient_group": "103",
+      "record": "103",
+      "sig_names": [
+        "MLII",
+        "V2"
+      ]
+    },
+    {
+      "im_mu_abs_max": 5.898059818321144e-17,
+      "im_mu_std": 6.1494162481751066e-18,
+      "n_N": 2526,
+      "n_V": 41,
+      "n_beats": 2567,
+      "patient_group": "105",
+      "record": "105",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 4.163336342344337e-17,
+      "im_mu_std": 5.762374727187838e-18,
+      "n_N": 1507,
+      "n_V": 520,
+      "n_beats": 2027,
+      "patient_group": "106",
+      "record": "106",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 2.949029909160572e-17,
+      "im_mu_std": 7.76657157154809e-18,
+      "n_N": 1739,
+      "n_V": 17,
+      "n_beats": 1756,
+      "patient_group": "108",
+      "record": "108",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 2.7755575615628914e-17,
+      "im_mu_std": 1.1477045595960943e-17,
+      "n_N": 0,
+      "n_V": 38,
+      "n_beats": 38,
+      "patient_group": "109",
+      "record": "109",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 2.7755575615628914e-17,
+      "im_mu_std": 0.0,
+      "n_N": 0,
+      "n_V": 1,
+      "n_beats": 1,
+      "patient_group": "111",
+      "record": "111",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 9.540979117872439e-18,
+      "im_mu_std": 1.9716844029888514e-18,
+      "n_N": 2537,
+      "n_V": 0,
+      "n_beats": 2537,
+      "patient_group": "112",
+      "record": "112",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 1.1492543028346347e-17,
+      "im_mu_std": 2.8321708631374283e-18,
+      "n_N": 1788,
+      "n_V": 0,
+      "n_beats": 1788,
+      "patient_group": "113",
+      "record": "113",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 5.551115123125783e-17,
+      "im_mu_std": 7.757047229669297e-18,
+      "n_N": 1820,
+      "n_V": 43,
+      "n_beats": 1863,
+      "patient_group": "114",
+      "record": "114",
+      "sig_names": [
+        "V5",
+        "MLII"
+      ]
+    },
+    {
+      "im_mu_abs_max": 6.245004513516506e-17,
+      "im_mu_std": 3.8535379162428e-18,
+      "n_N": 1952,
+      "n_V": 0,
+      "n_beats": 1952,
+      "patient_group": "115",
+      "record": "115",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 5.898059818321144e-17,
+      "im_mu_std": 7.697375310318898e-18,
+      "n_N": 2301,
+      "n_V": 109,
+      "n_beats": 2410,
+      "patient_group": "116",
+      "record": "116",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 1.2387009820646888e-17,
+      "im_mu_std": 3.1543364646917878e-18,
+      "n_N": 1533,
+      "n_V": 0,
+      "n_beats": 1533,
+      "patient_group": "117",
+      "record": "117",
+      "sig_names": [
+        "MLII",
+        "V2"
+      ]
+    },
+    {
+      "im_mu_abs_max": 2.0816681711721685e-17,
+      "im_mu_std": 9.8926764575488e-18,
+      "n_N": 0,
+      "n_V": 16,
+      "n_beats": 16,
+      "patient_group": "118",
+      "record": "118",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 8.326672684688674e-17,
+      "im_mu_std": 1.4599793227469272e-17,
+      "n_N": 1543,
+      "n_V": 444,
+      "n_beats": 1987,
+      "patient_group": "119",
+      "record": "119",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 1.3877787807814457e-17,
+      "im_mu_std": 4.014727837999204e-18,
+      "n_N": 1861,
+      "n_V": 1,
+      "n_beats": 1862,
+      "patient_group": "121",
+      "record": "121",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 2.6020852139652106e-17,
+      "im_mu_std": 6.718491873522558e-18,
+      "n_N": 2476,
+      "n_V": 0,
+      "n_beats": 2476,
+      "patient_group": "122",
+      "record": "122",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 1.3877787807814457e-17,
+      "im_mu_std": 3.76727078759027e-18,
+      "n_N": 1515,
+      "n_V": 3,
+      "n_beats": 1518,
+      "patient_group": "123",
+      "record": "123",
+      "sig_names": [
+        "MLII",
+        "V5"
+      ]
+    },
+    {
+      "im_mu_abs_max": 6.938893903907228e-17,
+      "im_mu_std": 1.9670393476674097e-17,
+      "n_N": 0,
+      "n_V": 47,
+      "n_beats": 47,
+      "patient_group": "124",
+      "record": "124",
+      "sig_names": [
+        "MLII",
+        "V4"
+      ]
+    },
+    {
+      "im_mu_abs_max": 8.673617379884035e-17,
+      "im_mu_std": 9.999102996234897e-18,
+      "n_N": 1742,
+      "n_V": 826,
+      "n_beats": 2568,
+      "patient_group": "200",
+      "record": "200",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 3.469446951953614e-17,
+      "im_mu_std": 4.6354905570036265e-18,
+      "n_N": 1625,
+      "n_V": 198,
+      "n_beats": 1823,
+      "patient_group": "201",
+      "record": "201",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 2.6020852139652106e-17,
+      "im_mu_std": 6.027625623979385e-18,
+      "n_N": 2061,
+      "n_V": 19,
+      "n_beats": 2080,
+      "patient_group": "201",
+      "record": "202",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 8.326672684688674e-17,
+      "im_mu_std": 9.299695648942059e-18,
+      "n_N": 2529,
+      "n_V": 444,
+      "n_beats": 2973,
+      "patient_group": "203",
+      "record": "203",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 2.7755575615628914e-17,
+      "im_mu_std": 2.8128393138693323e-18,
+      "n_N": 2571,
+      "n_V": 71,
+      "n_beats": 2642,
+      "patient_group": "205",
+      "record": "205",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 2.7755575615628914e-17,
+      "im_mu_std": 9.181920840332175e-18,
+      "n_N": 0,
+      "n_V": 105,
+      "n_beats": 105,
+      "patient_group": "207",
+      "record": "207",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 8.326672684688674e-17,
+      "im_mu_std": 1.2838921336003246e-17,
+      "n_N": 1585,
+      "n_V": 992,
+      "n_beats": 2577,
+      "patient_group": "208",
+      "record": "208",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 1.5612511283791264e-17,
+      "im_mu_std": 2.576120529064196e-18,
+      "n_N": 2621,
+      "n_V": 1,
+      "n_beats": 2622,
+      "patient_group": "209",
+      "record": "209",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 2.7755575615628914e-17,
+      "im_mu_std": 4.621574905382774e-18,
+      "n_N": 2422,
+      "n_V": 194,
+      "n_beats": 2616,
+      "patient_group": "210",
+      "record": "210",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 9.974659986866641e-18,
+      "im_mu_std": 2.366201494105287e-18,
+      "n_N": 922,
+      "n_V": 0,
+      "n_beats": 922,
+      "patient_group": "212",
+      "record": "212",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 1.1102230246251565e-16,
+      "im_mu_std": 1.554152131262538e-17,
+      "n_N": 2640,
+      "n_V": 220,
+      "n_beats": 2860,
+      "patient_group": "213",
+      "record": "213",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 1.1123914289701275e-16,
+      "im_mu_std": 1.684005285173939e-17,
+      "n_N": 0,
+      "n_V": 256,
+      "n_beats": 256,
+      "patient_group": "214",
+      "record": "214",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 2.7755575615628914e-17,
+      "im_mu_std": 3.917443488627187e-18,
+      "n_N": 3195,
+      "n_V": 164,
+      "n_beats": 3359,
+      "patient_group": "215",
+      "record": "215",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 4.163336342344337e-17,
+      "im_mu_std": 8.1791712936386e-18,
+      "n_N": 2082,
+      "n_V": 64,
+      "n_beats": 2146,
+      "patient_group": "219",
+      "record": "219",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 1.360673726469308e-17,
+      "im_mu_std": 3.7563907303054155e-18,
+      "n_N": 1953,
+      "n_V": 0,
+      "n_beats": 1953,
+      "patient_group": "220",
+      "record": "220",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 5.551115123125783e-17,
+      "im_mu_std": 7.5402175639752e-18,
+      "n_N": 2031,
+      "n_V": 396,
+      "n_beats": 2427,
+      "patient_group": "221",
+      "record": "221",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 1.0408340855860843e-17,
+      "im_mu_std": 2.3203720088430146e-18,
+      "n_N": 2062,
+      "n_V": 0,
+      "n_beats": 2062,
+      "patient_group": "222",
+      "record": "222",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 4.163336342344337e-17,
+      "im_mu_std": 9.684886444810884e-18,
+      "n_N": 2029,
+      "n_V": 473,
+      "n_beats": 2502,
+      "patient_group": "223",
+      "record": "223",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 1.249000902703301e-16,
+      "im_mu_std": 1.0790937875400662e-17,
+      "n_N": 1688,
+      "n_V": 362,
+      "n_beats": 2050,
+      "patient_group": "228",
+      "record": "228",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 5.551115123125783e-17,
+      "im_mu_std": 7.252904018149665e-18,
+      "n_N": 2255,
+      "n_V": 1,
+      "n_beats": 2256,
+      "patient_group": "230",
+      "record": "230",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 2.7755575615628914e-17,
+      "im_mu_std": 3.680886791764117e-18,
+      "n_N": 314,
+      "n_V": 2,
+      "n_beats": 316,
+      "patient_group": "231",
+      "record": "231",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 6.938893903907228e-17,
+      "im_mu_std": 1.4554460736179506e-17,
+      "n_N": 2229,
+      "n_V": 830,
+      "n_beats": 3059,
+      "patient_group": "233",
+      "record": "233",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    },
+    {
+      "im_mu_abs_max": 1.3877787807814457e-17,
+      "im_mu_std": 3.5922704671476375e-18,
+      "n_N": 2700,
+      "n_V": 3,
+      "n_beats": 2703,
+      "patient_group": "234",
+      "record": "234",
+      "sig_names": [
+        "MLII",
+        "V1"
+      ]
+    }
+  ],
+  "protocol_version": "1.0",
+  "records": [
+    "100",
+    "101",
+    "103",
+    "105",
+    "106",
+    "108",
+    "109",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "121",
+    "122",
+    "123",
+    "124",
+    "200",
+    "201",
+    "202",
+    "203",
+    "205",
+    "207",
+    "208",
+    "209",
+    "210",
+    "212",
+    "213",
+    "214",
+    "215",
+    "219",
+    "220",
+    "221",
+    "222",
+    "223",
+    "228",
+    "230",
+    "231",
+    "233",
+    "234"
+  ],
+  "versions": {
+    "machine": "x86_64",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "sympy": "1.14.0",
+    "torch": "2.15.0+cu132",
+    "wfdb": "5.5.1"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "outputs": {
+    "fig_budget_tau95.pdf": "c4fe7eab4eb669504e69c3e107f10ff8313a37beacde2d091bd09b66fa97fb34",
+    "fig_delta_forest.pdf": "3e4b0860c070142db16bec3959a19b87eba407ae4c5c1c9ceb5d49333894d7bc",
+    "fig_mechanism.pdf": "6fba5f1cdb3c97d7316c5ccb5c51d22c895d08adb07717c5a3c323cccbc3e50d",
+    "fig_pr_tau95.pdf": "488a9a9e1df4971e18fbf5bde6218ec50f9fac75a486e8c44f16f503fc804568",
+    "fig_tau_sweep.pdf": "63b2d809880c9c79a8b303a38c183ea400232e5f0162bf31f6fa47feb12620f9",
+    "results_macros.tex": "799435849ea20669ee112919a975f677c85fd324518d9ed86c0970e2b2cb2fd5",
+    "tab_budget_tau95.tex": "624e99f3392bcf3a2f842178930fcc3a9eeb6bb4e16fb72c6a0ff2fa508b6f91",
+    "tab_census.tex": "9a551a86c9da969c2e6d88cc768cc29194183f238b31b60690d78e851084371e",
+    "tab_classifier.tex": "1f767c40412b7d7b7be16a4a99f886d8c639ddd95c955e7354aa73990ba3c2bd",
+    "tab_cohorts.tex": "0d8aa1b2dba8be1318e987f809e19298c327ecb86276f58156351000ae7a79d0",
+    "tab_mechanism.tex": "4f94e9a43427f1690d763f421da260648a6600a8fe4fc30ad6e1055ad87b394d",
+    "tab_primary.tex": "67397a6f2595bd354cd173aac0ed075cbc5dbca22f387debea19552c5acc1a94",
+    "tab_scores_cohorts.tex": "e28cff1c767624546c709866732d1789f592f28094a5bd3a1dbc22f7e7218452",
+    "tab_scores_tau95.tex": "653680a14a25b790b0e854b320eac44f6c0562cfec74ea2fa04d18fbbd28173c",
+    "tab_tau_sweep.tex": "d5f56ab4c22791417a201e17c64675d4f3a23cff74d6e96bff812ba37f8cbf44"
+  },
+  "profile": "protocol",
+  "protocol": {
+    "amendments": [
+      1,
+      2,
+      3
+    ],
+    "version": "1.0"
+  },
+  "root": "../runs/protocol_v1",
+  "sources": {
+    "analysis/R1/census_scores.csv": "7e7f988c7f93575b516657c1d8db8641ff5eb353310348b0178e2f8c979dd5f1",
+    "analysis/R1/cohort_summary.csv": "aec59f2ffe68dd3458fba7d373fd6fb1c6001f4a73db2448b47d10b6c8ead4c0",
+    "analysis/R1/per_record_A95.csv": "70c2d775552df0b84016e6462358ea5268f6cf2b71ab8ec69a4e15e6e0ee2f61",
+    "analysis/R1/results.json": "40331c3d62051c2de0cdd4478b897e87892a58b847e3f5d865b4dc9007307bfe",
+    "analysis/R1/scores.csv": "dfe83959667bad3f85173e19c47b2edda61ba0b8511d7865830483df6336c9d6",
+    "analysis/R2/results.json": "8211d9cb2addbd32b7867efbe2934769a7c662306ec7d9a3a60faa0712d2f1ef",
+    "analysis/R3/results.json": "03e3c4e4d41da0dd9441289d58f13d024806b1914018f7581f8aa37f1e6e33c0",
+    "analysis/R4/results.json": "96a15a33addb8efe7fceb9af74ca5436950cbc3442ef3154333120effafed55f",
+    "analysis/seed_average.json": "bb8af243608436d994e23c238786646e2de0c2624fa303d1f5d96b17d85ba128"
+  },
+  "stamp": ""
+}

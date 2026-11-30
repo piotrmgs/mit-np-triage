@@ -1,25 +1,24 @@
-name: mitbih-np-triage
+# conda env create -f environment.yml && conda activate mit-np-triage
+# Same packages and versions as requirements.txt (the versions of the reported analysis).
+name: mit-np-triage
 channels:
-  - pytorch
   - conda-forge
 dependencies:
-  - python=3.10
+  - python=3.13
   - pip
-  - pytorch
-  - torchvision
-  - torchaudio
-  - numpy
-  - scipy
-  - pandas
-  - scikit-learn
-  - umap-learn
-  - sympy
-  - matplotlib
-  - tqdm
-  - seaborn
-  - psutil
   - pip:
-    - torch-complex
-    - lime
-    - shap
-    - wfdb
+      - numpy==2.5.3
+      - scipy==1.18.1
+      - pandas==3.0.5
+      - scikit-learn==1.9.1
+      - sympy==1.14.0
+      - torch==2.15.0
+      - wfdb==5.5.1
+      - matplotlib==3.11.2
+      - threadpoolctl==3.7.0
+      - pytest==9.1.1
+      - seaborn==0.13.2
+      - tqdm==4.70.1
+      - shap==0.54.1
+      - lime==0.2.0.1
+      - psutil==7.2.2

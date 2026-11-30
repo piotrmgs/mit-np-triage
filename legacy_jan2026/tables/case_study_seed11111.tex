@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\caption{Representative silent failures in the high-confidence accept cohort (seed 11111, $n{=}1000$): errors prioritized by onset radius $\rd$ but ranked low by confidence ($1-\pmax$). Ranks are within the cohort (lower = reviewed earlier).}
+\label{tab:case-study}
+\small
+\begin{tabular}{l l r r r r}
+\toprule
+Record & Error (true$\rightarrow$pred) & $\pmax$ & $\rd$ & Rank by $\rd$ & Rank by $1-\pmax$ \\
+\midrule
+106 & PVC$\rightarrow$N & 0.967 & 561.81 & 4 & 63 \\
+223 & N$\rightarrow$PVC & 0.994 & 15.25 & 7 & 409 \\
+223 & PVC$\rightarrow$N & 0.971 & 11.54 & 8 & 88 \\
+223 & PVC$\rightarrow$N & 0.972 & 9.69 & 11 & 97 \\
+106 & PVC$\rightarrow$N & 0.974 & 6.01 & 14 & 116 \\
+212 & N$\rightarrow$PVC & 0.980 & 5.99 & 15 & 186 \\
+223 & N$\rightarrow$PVC & 0.993 & 5.87 & 16 & 397 \\
+223 & PVC$\rightarrow$N & 0.967 & 5.60 & 18 & 66 \\
+\bottomrule
+\end{tabular}
+\normalsize
+\end{table}

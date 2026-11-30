@@ -1,0 +1,21 @@
+# Python 3.13. Versions with which the reported analysis was run (Linux x86_64, CPU only; see
+# results/provenance.json for the platform, BLAS build and the versions of numpy, scipy, pandas,
+# scikit-learn, sympy, torch and wfdb).  A CPU-only build of torch is sufficient.
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+scikit-learn==1.9.1
+sympy==1.14.0
+torch==2.15.0
+wfdb==5.5.1
+matplotlib==3.11.2
+threadpoolctl==3.7.0
+pytest==9.1.1
+# imported at module level by the released modules that accept_audit reuses (src/, mit_bih_pre/)
+seaborn==0.13.2
+tqdm==4.70.1
+shap==0.54.1
+lime==0.2.0.1
+psutil==7.2.2
+# optional, only for the UMAP plots of the released up_real.py (--embed_method umap):
+# umap-learn==0.6.0

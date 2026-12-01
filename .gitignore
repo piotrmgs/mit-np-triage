@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# MIT-BIH records (PhysioNet) are never committed
+mit-bih/
+physionet.org/
+mit-bih-arrhythmia-database-*/
+# pipeline outputs (large); the final summary files are tracked in results/
+runs/
+paper_assets/
+# outputs of the released (January 2026) scripts, which write to results/<name>
+results/bspc_*/
+results/NP_bspc_*/
